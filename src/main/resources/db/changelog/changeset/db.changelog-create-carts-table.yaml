@@ -1,0 +1,21 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1-create-carts-table
+      author: Selen Kalbaliyeva
+      changes:
+        - createTable:
+            schemaName: public
+            tableName: carts
+            columns:
+              - column:
+                  name: cart_id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: customer_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
